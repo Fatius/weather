@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #282C33;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+    --body: #fff;
+    --color: #000000;
+    --shadow: 2px 5px 25px -3px rgba(180, 180, 180, 0.25);
+    --filter: invert(0%);
+  --like: rotate(180deg);
+}
+
+*{
+  text-decoration: none;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+  background: var(--body);
+  color: var(--color);
+  transition: 1s;
+  &.active {
+        --body: #282C33;
+        --color: #ffffff;
+        --shadow: 2px 5px 25px -3px rgb(0, 13, 255);
+        --filter: invert(100%);
+        --like: rotate(0deg);
+    }
+}
+
+html {
+  scroll-behavior: smooth;
+}
